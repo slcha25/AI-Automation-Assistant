@@ -337,4 +337,8 @@ Both projects follow the same principles:
 
 ## Author
 
-**San** — E-commerce Data Analysis and Strategy extern, AI Tech Corps participant, building practical AI and automation workflows for small teams and non-profits.
+**Sok Leng Chan (Sandra)** —  AI Tech Corps - AI solution associate, building practical AI and automation workflows for small teams and non-profits.
+
+- 🔗 [linkedin.com/in/sok-chan](https://linkedin.com/in/sok-chan)
+- 💻 [github.com/slcha25](https://github.com/slcha25)
+
